@@ -1,0 +1,193 @@
+ano,mes,orgao,evento,valor_rs,qtd_lancamentos,fonte
+2025,1,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,800000.00,1,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,25481887.34,154,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,6127488.32,106,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,5256633.95,108,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1688643.53,31,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,31339168.42,176,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2124145.53,101,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,1782340.90,87,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,112632.85,7,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,235745157.85,73,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,58823333.02,76,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,58766878.65,65,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,12150445.53,21,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,1371079738.81,2327,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,192769589.70,1888,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,1,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,179985940.73,1692,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,183680.60,3,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,5925793.93,77,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,6357598.28,103,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,6297764.82,116,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1702547.40,33,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1855274.00,93,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2564457.21,146,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2522189.09,136,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,4983.47,4,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,61265.59,17,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,59033075.21,95,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,59007106.04,84,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,19667776.15,45,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,872874897.44,2126,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,473900213.18,2876,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,2,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,375376240.93,2549,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,3601.76,1,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,8985307.90,69,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,6420400.28,112,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,6354618.09,142,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1665034.07,36,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1731466.24,96,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2334407.74,127,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2240721.69,118,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,105293.18,28,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,1861065.34,37,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,60813826.52,112,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,60825512.55,87,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,5048804.28,532,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,89577947.44,813,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,413229899.68,2694,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,3,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,475184060.18,2513,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,39867.48,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,5078062.57,78,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,6488952.38,121,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,6453684.01,146,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1778982.97,36,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1846313.93,131,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2418848.85,163,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2452300.08,159,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,55042.16,7,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,14134856.60,60,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,71793167.52,129,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,71787871.91,119,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,6138176.66,67,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,469423893.11,1122,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,468033039.66,2752,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,4,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,482277154.31,2743,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,62666.23,4,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,5752791.92,68,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,7041318.12,110,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,7062211.48,125,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1652412.81,35,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1785770.68,116,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2308870.07,174,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2379999.02,164,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,50058.25,14,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,242870862.62,62,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,61399274.71,136,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,61345053.25,129,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,2930193.35,69,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,570502944.68,608,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,500285151.75,3158,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,5,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,471267555.01,2865,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,455585.22,3,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,6423867.52,68,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,7465143.19,108,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,7016946.49,120,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,2340286.92,33,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,2524263.94,112,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2897682.44,165,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,3120244.18,162,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,16885.16,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,16563269.45,32,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,76740844.97,116,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,76728539.08,112,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,50760261.81,58,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,664379241.57,1596,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,418900144.21,3167,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,6,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,453767870.19,3107,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,1103262.24,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,5801481.36,79,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,7065702.89,110,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,7422560.55,123,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1874635.90,35,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1837122.70,81,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2530764.81,130,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2237900.74,128,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,49587.24,11,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,182521.31,39,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,60410913.24,126,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,60411591.34,110,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,39035658.14,120,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,374880943.54,656,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,524728985.24,3098,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,7,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,467769031.32,2767,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,2361.98,2,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,5597179.23,74,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,7182075.79,114,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,6903566.15,117,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1588771.00,29,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1998463.28,118,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2135400.32,123,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2191335.33,118,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,54781.61,14,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,242733224.66,72,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,60595890.76,136,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,60386255.23,116,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,32328754.08,95,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,659260714.45,983,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,473651596.43,2811,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,8,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,493119665.14,2866,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,300705.54,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,5860102.02,74,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,6815989.81,111,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,6738511.61,162,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1967615.29,34,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1677058.88,106,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2409211.66,158,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2320082.11,146,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,6216771.64,7,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,370924.13,19,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,60828488.91,164,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,61085112.97,163,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,20371784.44,161,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,299199838.04,676,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,462956747.31,3124,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,9,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,474274699.05,2825,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,759574.47,29,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,5630125.30,61,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,6503832.00,98,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,7039538.79,97,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,1398970.67,27,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,2015650.97,106,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2278229.39,141,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2341677.13,148,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,45507.42,11,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,127109.60,12,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,60478082.71,102,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,60482600.43,106,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,41487591.80,178,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,216009785.99,694,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,475207433.81,2823,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,10,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,433659351.02,2784,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,529745.56,11,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,9075805.02,88,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,9996131.78,119,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,9517823.97,126,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,4806381.44,61,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,1759288.10,101,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,2361033.00,148,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,2232159.48,136,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,54805.28,19,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,15199064.58,16,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,61967478.54,105,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,61968879.88,95,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,70031537.10,235,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,202297034.89,769,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,412962685.27,3223,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,11,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,443027676.36,2802,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,1436072.38,20,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,7319278.29,98,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,7780653.89,109,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,CÂMARA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,8284679.25,149,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,anulacao,492601.25,27,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,empenhado,3107038.08,69,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,liquidado,3422065.26,134,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,FACULDADE DE DIREITO DE SÃO BERNARDO DO CAMPO,pago,3898219.83,128,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,anulacao,15884156.76,88,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,empenhado,40435696.51,65,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,liquidado,94653047.09,145,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,INSTITUTO DE PREV.DO MUN.DE SAO BERNARDO DO CAMPO-SBCPREV,pago,94631486.85,148,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,anulacao,210617984.22,1325,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,empenhado,346842557.96,756,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,liquidado,414817580.46,3014,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2025,12,PREFEITURA MUNICIPAL DE SÃO BERNARDO DO CAMPO,pago,473179557.81,3078,TCE-SP /api/json/despesas/sao-bernardo-do-campo
