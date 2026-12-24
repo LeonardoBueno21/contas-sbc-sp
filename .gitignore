@@ -1,0 +1,4 @@
+# Dados brutos da API trazem nome e CPF parcial de pessoas fisicas: nunca versionar.
+dados/brutos/*/*.json
+__pycache__/
+*.pyc

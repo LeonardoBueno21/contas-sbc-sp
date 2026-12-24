@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contas públicas de São Bernardo do Campo</title>
+<style>
+  :root { --fg:#1c2733; --mut:#5b6773; --bg:#f6f7f9; --card:#fff; --bd:#dde1e6;
+          --c1:#2b6cb0; --c2:#dd8b2b; --c3:#2f8f5b; --c4:#8a4fbf; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--fg); background:var(--bg); }
+  header, main, footer { max-width:1000px; margin:0 auto; padding:0 16px; }
+  header { padding-top:24px; }
+  h1 { font-size:1.5rem; margin:0 0 4px; }
+  h2 { font-size:1.15rem; margin:0 0 4px; }
+  .sub { color:var(--mut); margin:0 0 12px; }
+  .barra { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin:8px 0 16px; }
+  select { font:inherit; padding:4px 8px; }
+  section.card { background:var(--card); border:1px solid var(--bd); border-radius:8px; padding:16px; margin:0 0 16px; }
+  .aviso { background:#fff8e6; border:1px solid #f0d58c; border-radius:6px; padding:8px 12px; margin:8px 0; font-size:.9rem; }
+  .fonte { color:var(--mut); font-size:.82rem; margin:8px 0 0; }
+  .legenda { display:flex; gap:14px; flex-wrap:wrap; font-size:.85rem; margin:6px 0; }
+  .legenda i { display:inline-block; width:12px; height:12px; margin-right:5px; vertical-align:-1px; border-radius:2px; }
+  svg { width:100%; height:auto; display:block; }
+  svg text { font:11px system-ui,sans-serif; fill:#5b6773; }
+  table { border-collapse:collapse; width:100%; font-size:.85rem; margin-top:8px; }
+  th, td { border-bottom:1px solid var(--bd); padding:4px 8px; text-align:right; }
+  th:first-child, td:first-child { text-align:left; }
+  details { margin-top:8px; }
+  footer { padding-bottom:32px; color:var(--mut); font-size:.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Contas públicas de São Bernardo do Campo</h1>
+  <p class="sub">Só números e fontes. Sem interpretação de causas. Dados abertos do TCE-SP e do Tesouro Nacional (Siconfi).</p>
+  <div class="barra">
+    <label>Ano: <select id="ano"></select></label>
+    <span id="status" class="sub"></span>
+  </div>
+</header>
+
+<main>
+  <section class="card" id="sec-receita">
+    <h2>Receita prevista × arrecadada</h2>
+    <p class="sub">Receita total do município, por bimestre acumulado. Fonte da previsão e do arrecadado: RREO Anexo 01 (Siconfi).</p>
+    <div class="legenda" id="leg-receita"></div>
+    <div id="g-receita"></div>
+    <details><summary>Valores (R$ milhões)</summary><div id="t-receita"></div></details>
+    <p class="fonte" id="f-receita"></p>
+  </section>
+
+  <section class="card" id="sec-despesa">
+    <h2>Despesa empenhada, liquidada e paga por mês</h2>
+    <p class="sub">Soma de todos os lançamentos do órgão escolhido, no mês do evento.</p>
+    <div class="barra"><label>Órgão: <select id="orgao"></select></label></div>
+    <div class="legenda" id="leg-despesa"></div>
+    <div id="g-despesa"></div>
+    <details><summary>Valores (R$ milhões) e anulações</summary><div id="t-despesa"></div></details>
+    <p class="fonte" id="f-despesa"></p>
+  </section>
+
+  <section class="card" id="sec-fuabc">
+    <h2>Pagamentos à Fundação do ABC (FUABC) por mês</h2>
+    <p class="sub">Lançamentos de despesa em que o fornecedor é a FUABC. Não distingue contrato: soma todos os contratos e convênios com o CNPJ.</p>
+    <div class="barra"><label>CNPJ: <select id="cnpj"></select></label></div>
+    <div class="legenda" id="leg-fuabc"></div>
+    <div id="g-fuabc"></div>
+    <details><summary>Valores (R$ milhões) e anulações</summary><div id="t-fuabc"></div></details>
+    <p class="fonte" id="f-fuabc"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Dados informados pelos próprios órgãos; o TCE-SP avisa que serão verificados pela fiscalização ordinária.
+  Os CSVs ficam em <code>dados/tratados/</code>. Como atualizar: veja o <a href="README.md">README</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

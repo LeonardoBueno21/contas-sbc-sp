@@ -1,0 +1,63 @@
+ano,mes,cnpj,evento,valor_rs,qtd_lancamentos,fonte
+2026,1,57.571.275/0001-00 (FUABC matriz),empenhado,8330518.10,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,1,57.571.275/0001-00 (FUABC matriz),liquidado,1397531.36,1,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,1,57.571.275/0001-00 (FUABC matriz),pago,1397531.36,1,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,1,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,372560196.52,45,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,1,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,200938407.53,66,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,1,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,200938407.53,72,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,2,57.571.275/0001-00 (FUABC matriz),empenhado,4420506.27,3,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,2,57.571.275/0001-00 (FUABC matriz),liquidado,5651887.43,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,2,57.571.275/0001-00 (FUABC matriz),pago,5651887.43,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,2,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,21456202.40,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,2,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,131372118.23,92,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,2,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,131372118.23,92,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,3,57.571.275/0001-00 (FUABC matriz),liquidado,2107826.14,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,3,57.571.275/0001-00 (FUABC matriz),pago,2107826.14,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,3,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,166923389.49,30,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,3,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,116882676.86,56,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,3,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,116882676.86,56,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,4,57.571.275/0001-00 (FUABC matriz),empenhado,2339501.99,3,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,4,57.571.275/0001-00 (FUABC matriz),liquidado,2144450.96,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,4,57.571.275/0001-00 (FUABC matriz),pago,2127310.82,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,4,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,240064343.53,35,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,4,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,106258252.72,81,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,4,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,106258252.72,77,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,5,57.571.275/0001-00 (FUABC matriz),anulacao,110175.93,2,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,5,57.571.275/0001-00 (FUABC matriz),empenhado,4393465.19,4,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,5,57.571.275/0001-00 (FUABC matriz),liquidado,2139118.19,8,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,5,57.571.275/0001-00 (FUABC matriz),pago,1276506.93,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,5,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,78839307.33,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,5,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,162506173.35,70,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,5,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,162506173.35,70,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,6,57.571.275/0001-00 (FUABC matriz),empenhado,1473479.81,3,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,6,57.571.275/0001-00 (FUABC matriz),liquidado,2134082.12,8,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,6,57.571.275/0001-00 (FUABC matriz),pago,2145889.49,10,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,6,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),anulacao,19248727.56,1,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,6,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,149450545.59,32,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,6,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,109395544.28,61,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,6,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,109395544.28,61,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,7,57.571.275/0001-00 (FUABC matriz),empenhado,1863366.13,2,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,7,57.571.275/0001-00 (FUABC matriz),liquidado,2216060.53,7,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,7,57.571.275/0001-00 (FUABC matriz),pago,2186542.11,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,7,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,106924352.30,33,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,7,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,144847700.68,59,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,7,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,144847700.68,59,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,8,57.571.275/0001-00 (FUABC matriz),empenhado,1242923.67,3,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,8,57.571.275/0001-00 (FUABC matriz),liquidado,2132324.45,7,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,8,57.571.275/0001-00 (FUABC matriz),pago,2146890.20,7,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,8,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,41865836.69,33,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,8,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,89296838.64,48,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,8,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,89296838.64,48,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,9,57.571.275/0001-00 (FUABC matriz),empenhado,1983753.71,4,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,9,57.571.275/0001-00 (FUABC matriz),liquidado,2127156.11,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,9,57.571.275/0001-00 (FUABC matriz),pago,2130301.41,6,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,9,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,91721801.07,38,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,9,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,132279666.52,88,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,9,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,132279666.52,88,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,10,57.571.275/0001-00 (FUABC matriz),anulacao,33404.02,2,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,10,57.571.275/0001-00 (FUABC matriz),empenhado,1996770.15,5,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,10,57.571.275/0001-00 (FUABC matriz),liquidado,2140724.77,12,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,10,57.571.275/0001-00 (FUABC matriz),pago,2130251.33,9,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,10,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),empenhado,119953760.98,31,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,10,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),liquidado,89403549.58,48,TCE-SP /api/json/despesas/sao-bernardo-do-campo
+2026,10,57.571.275/0025-70 (FUABC - Complexo de Saude de SBC),pago,89403549.58,48,TCE-SP /api/json/despesas/sao-bernardo-do-campo
